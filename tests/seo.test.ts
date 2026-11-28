@@ -51,7 +51,6 @@ test("every acquisition page has a unique canonical sitemap URL", () => {
   for (const path of [
     "/services",
     "/about",
-    "/software",
     "/locations",
     "/guides/pet-sitting-rates",
     ...services.map((s) => `/services/${s.slug}`),
@@ -66,6 +65,8 @@ test("every acquisition page has a unique canonical sitemap URL", () => {
     })
     expect(metadata.twitter).toMatchObject({ description: "Care by Drew" })
   }
+  // The software page stays reachable by link but is kept out of search.
+  expect(urls).not.toContain(site.url + "/software")
 })
 
 test("priority service pages target local search phrases in metadata", () => {
