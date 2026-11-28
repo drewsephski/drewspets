@@ -9,6 +9,7 @@ import { PhotoGallery } from "@/components/site/photo-gallery"
 import { aboutPhoto } from "@/lib/gallery"
 import { FAQ, FinalCTA } from "@/components/site/shared"
 import { PaymentCTA } from "@/components/payment-cta"
+import { SoftwareSection } from "@/components/site/software-section"
 export const metadata = pageMetadata(
   "Dog Sitting & Pet Sitting in Fox River Grove & Cary, IL",
   site.description,
@@ -393,6 +394,7 @@ export default function Home() {
         <FAQ />
       </section>
       <FinalCTA />
+      <SoftwareSection />
     </>
   )
 }

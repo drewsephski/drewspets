@@ -11,16 +11,11 @@ import {
 } from "@/lib/software-projects"
 import { pageMetadata } from "@/lib/seo"
 
-// Kept reachable by direct link, but out of search results, the sitemap and the
-// site navigation so drewspets.com reads to Google as a pet care business only.
-export const metadata = {
-  ...pageMetadata(
-    "Software & Websites by Drew",
-    "Websites, voice agents, and other software built by Drew. See a few projects and send a short, no-commitment inquiry.",
-    "/software"
-  ),
-  robots: { index: false, follow: true },
-}
+export const metadata = pageMetadata(
+  "Software & Websites by Drew",
+  "Websites, voice agents, and other software built by Drew. See a few projects and send a short, no-commitment inquiry.",
+  "/software"
+)
 
 export default function Software() {
   return (

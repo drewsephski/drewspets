@@ -44,6 +44,7 @@ export function Footer() {
           <Link href="/apply">
             Future sitter opportunities <ArrowUpRight size={13} />
           </Link>
+          <Link href="/software">Software & websites</Link>
         </div>
         <div className="footer-note">
           <span className="eyebrow">YOUR LOCAL PET PERSON.</span>
