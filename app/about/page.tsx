@@ -93,11 +93,6 @@ export default function AboutPage() {
                   </a>
                 </li>
                 <li>
-                  <a href={site.sitterProfileUrl} className="text-link">
-                    My Sitterfolio profile <ArrowUpRight size={16} />
-                  </a>
-                </li>
-                <li>
                   <a href={site.googleReviewUrl} className="text-link">
                     Leave an honest review <ArrowUpRight size={16} />
                   </a>

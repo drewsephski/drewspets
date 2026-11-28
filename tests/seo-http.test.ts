@@ -103,7 +103,8 @@ describe.skipIf(!baseUrl)("rendered local-search pages", () => {
       url: `${site.url}/about`,
       mainEntity: { "@id": `${site.url}/#drew` },
     })
-    expect(about.html).toContain(`href="${site.sitterProfileUrl}"`)
+    // The Sitterfolio profile is still branded "Cozy Paws", so it is not linked.
+    expect(about.html).not.toContain("sitterfolio.com")
     for (const page of [about, home]) {
       expect(page.html).toContain(`href="${site.googleReviewUrl}"`)
       // Attribute encoding turns the ampersand into an HTML entity, when present.

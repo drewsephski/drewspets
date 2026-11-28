@@ -132,6 +132,7 @@ export function businessSchema() {
         logo: `${site.url}/brand/dog-portrait.png`,
         sameAs: [site.googleMapsUrl],
         telephone: site.phone,
+        priceRange: "From $22",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Fox River Grove",
@@ -150,7 +151,6 @@ export function businessSchema() {
         "@id": `${site.url}/#drew`,
         name: "Drew",
         url: `${site.url}/about`,
-        sameAs: [site.sitterProfileUrl],
         jobTitle: "Pet sitter and dog walker",
         image: `${site.url}/images/drew-and-dog-at-home.jpg`,
         worksFor: { "@id": `${site.url}/#business` },

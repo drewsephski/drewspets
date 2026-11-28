@@ -16,7 +16,6 @@ export const site = {
   googleReviewUrl:
     process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL ||
     "https://g.page/r/CUe9Duvb3Me-EBM/review",
-  sitterProfileUrl: "https://drew.sitterfolio.com/",
 }
 export const services = [
   {

@@ -101,6 +101,31 @@ export default async function Location({
               <p>{l.tip}</p>
             </div>
           </section>
+          {l.core ? (
+            <section>
+              <h2>Regular weekday dog walks in {l.name}</h2>
+              <p>
+                If your dog needs a midday break on workdays, we can set up a
+                standing weekly plan instead of booking walk by walk. Tell me
+                which weekdays and what time window suit you, and I’ll confirm
+                what fits my current schedule.
+              </p>
+              <ul className="list-disc space-y-3 pl-5">
+                <li>The same person every time: I do every walk myself.</li>
+                <li>A walk that follows your dog’s usual route and pace.</li>
+                <li>Photo updates so you know how the walk went.</li>
+                <li>Walks start at $22, and we agree the price before we begin.</li>
+              </ul>
+              <p>
+                <Link
+                  href="/book?service=dog-walking"
+                  className="text-link"
+                >
+                  Ask about weekday walks <ArrowUpRight size={16} />
+                </Link>
+              </p>
+            </section>
+          ) : null}
           <section>
             <h2>Services in {l.name}</h2>
             <ServiceLinks />
