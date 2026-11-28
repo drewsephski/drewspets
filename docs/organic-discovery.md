@@ -11,8 +11,9 @@ offer, and breadcrumb markup use the same published facts.
 
 `/about` identifies Drew as the person providing care, describes the care
 process and coverage limits, and links to the confirmed Google listing and
-the owner-supplied Sitterfolio profile. The business's `sameAs` points to
-Google; the person's `sameAs` points to Sitterfolio. The rates guide includes
+the confirmed Google listing. The business's `sameAs` points to Google.
+The Sitterfolio profile was unlinked on Nov 28, 2026 because it is still
+branded "Cozy Paws" and competes for the same searches. The rates guide includes
 a visible author link and matching Article markup. Neither markup implies
 an endorsement, review rating, or guaranteed search inclusion.
 
@@ -207,8 +208,8 @@ Prioritize these next steps:
 2. Align Sitterfolio's business identity. The owner-supplied profile at
    `https://drew.sitterfolio.com/` currently calls the business “Cozy Paws.”
    Use Drew’s Pet Care consistently if these represent the same business,
-   and add a link back to `https://drewspets.com`. Until aligned, the site
-   links it as Drew's personal sitter profile, not a business alias.
+   and add a link back to `https://drewspets.com`. The site no longer links
+   it; relink it only once it carries the Drew's Pet Care name.
 3. Ask customers after completed care for an honest Google review using
    `https://g.page/r/CUe9Duvb3Me-EBM/review`. No requests were sent by this
    work, and no reviews were copied or invented.
