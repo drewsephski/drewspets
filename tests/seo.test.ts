@@ -118,14 +118,13 @@ test("public profiles connect the business and sitter to the correct entities", 
     telephone: site.phone,
     sameAs: [site.googleMapsUrl],
     logo: `${site.url}/brand/dog-portrait.png`,
+    priceRange: "From $22",
   })
-  expect(sitter).toMatchObject({
-    url: `${site.url}/about`,
-    sameAs: ["https://drew.sitterfolio.com/"],
-  })
-  // Sitterfolio currently has a different business label. It identifies Drew,
-  // not a second local branch or a verified business name alias.
-  expect(business?.sameAs).not.toContain(site.sitterProfileUrl)
+  expect(sitter).toMatchObject({ url: `${site.url}/about` })
+  // The Sitterfolio profile is still branded "Cozy Paws", so neither the
+  // business nor Drew points to it until it carries the Drew's Pet Care name.
+  expect(sitter).not.toHaveProperty("sameAs")
+  expect(JSON.stringify(graph)).not.toContain("sitterfolio.com")
   expect(aboutSchema()).toMatchObject({
     "@type": "AboutPage",
     url: `${site.url}/about`,
