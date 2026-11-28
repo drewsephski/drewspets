@@ -1,14 +1,14 @@
 ---
-title: "Booking Pet Care for Thanksgiving and December Travel"
-description: "Holiday trips are coming up, so here is why to request pet care early, what to send with your request, and how quotes are built."
-date: "2026-11-10"
+title: "Booking Pet Care for Christmas and New Year Travel"
+description: "Traveling for Christmas or New Year? Here is why to request pet care early, what to send with your request, and how quotes are built."
+date: "2026-11-28"
 tags: ["holidays","booking","pet-sitting"]
 services: ["overnight-dog-sitting","house-sitting","drop-ins"]
 locations: []
 draft: false
 ---
 
-Request your Thanksgiving or December pet care as soon as your travel dates are firm. Send the service you want, your dates, and a short description of your pets, and I will follow up personally about fit, availability, and an exact quote. A request is free, carries no obligation, and needs no payment. Sending one early simply gives us more time to get the details right before you leave.
+Request your Christmas or New Year pet care as soon as your travel dates are firm. Send the service you want, your dates, and a short description of your pets, and I will follow up personally about fit, availability, and an exact quote. A request is free, carries no obligation, and needs no payment. Sending one early simply gives us more time to get the details right before you leave.
 
 ## Why an early request helps
 
@@ -60,7 +60,7 @@ Sending a request costs nothing and does not commit you to anything. We talk fir
 
 Booking is one part of holiday planning. Your pet also needs time to adjust to a sitter in the home, and the routine side of that is worth starting before the trip. For practical steps you can take at home, read [how to prepare your dog for a holiday pet sitter](/blog/prepare-dog-for-holiday-pet-sitter).
 
-Some general steps apply to nearly every pet. Keep their normal food and daily routine as steady as you can, make sure any ID tags and contact information are current, and leave clear notes about anything a sitter should know. If your trip overlaps Thanksgiving week, a request sent now leaves more time for the conversation than one sent the week before you leave.
+Some general steps apply to nearly every pet. Keep their normal food and daily routine as steady as you can, make sure any ID tags and contact information are current, and leave clear notes about anything a sitter should know. If your trip falls over Christmas or New Year, a request sent now leaves more time for the conversation than one sent the week before you leave.
 
 ## Timing for your trip
 
