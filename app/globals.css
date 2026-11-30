@@ -2267,6 +2267,9 @@ summary:focus-visible {
   gap: 20px 28px;
   margin-top: 28px;
 }
+.hero-service-links {
+  justify-content: center;
+}
 .hero-local {
   justify-content: center;
   margin-top: 22px;
