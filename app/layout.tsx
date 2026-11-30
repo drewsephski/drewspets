@@ -14,6 +14,7 @@ const editorial = Lora({
   subsets: ["latin"],
   style: ["normal", "italic"],
   variable: "--font-editorial",
+  preload: false,
 })
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

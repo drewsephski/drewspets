@@ -116,7 +116,6 @@ export function DateField({
               variant="outline"
               className="date-trigger"
               aria-labelledby={labelId}
-              aria-required={required}
             />
           }
         >

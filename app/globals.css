@@ -3213,3 +3213,58 @@ html {
     right: 20px;
   }
 }
+
+/* Phone readability and tap targets.
+   Keeps the layout as is; lifts the smallest text (prices, notes, form hints,
+   footer links) to sizes a phone can read without zooming, and gives small
+   links a finger-sized target. */
+@media (max-width: 700px) {
+  .more-services span,
+  .service-option span,
+  .hero-local,
+  .hero-caption,
+  .location-label,
+  .quiet-note,
+  .pricing-note,
+  .area-footnote,
+  .rate-card small,
+  .request-privacy,
+  .consent {
+    font-size: 12px;
+  }
+  .cta-note {
+    font-size: 11px;
+  }
+  .calendar-day small {
+    font-size: 10px;
+  }
+  .field small {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #5f6657;
+  }
+  .location-label {
+    color: #5f6857;
+  }
+  .footer-main > div > a:not(.brand) {
+    font-size: 14px;
+    margin-bottom: 0;
+    padding: 9px 0;
+  }
+  .footer-bottom {
+    font-size: 12px;
+    color: #62655a;
+    align-items: center;
+  }
+  .footer-bottom a {
+    display: inline-block;
+    padding: 12px 4px;
+  }
+  .faq-item .faq-trigger {
+    font-size: 15px;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+}

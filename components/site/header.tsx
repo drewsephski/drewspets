@@ -26,7 +26,7 @@ export function Brand() {
         width={48}
         height={48}
         className="brand-portrait"
-        priority
+        loading="eager"
       />
       <span>
         Drew’s<span className="brand-sub">PET CARE</span>
