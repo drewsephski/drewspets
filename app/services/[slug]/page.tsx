@@ -62,7 +62,8 @@ export default async function ServicePage({
               src={s.image}
               alt={s.imageAlt}
               fill
-              priority
+              loading="eager"
+              fetchPriority="high"
               sizes="(max-width: 760px) 100vw, 520px"
               style={{ objectPosition: s.imagePosition ?? "center" }}
             />

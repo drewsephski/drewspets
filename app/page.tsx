@@ -78,7 +78,8 @@ export default function Home() {
               src="/images/drew-walking-with-dog.jpg"
               alt="Drew spending time with a dog outdoors"
               fill
-              preload
+              loading="eager"
+              fetchPriority="high"
               sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1100px) 90vw, 960px"
             />
           </div>

@@ -209,6 +209,7 @@ export function BookingForm({
                   label="Number of pets"
                   name="petCount"
                   type="number"
+                  inputMode="numeric"
                   min={1}
                   max={30}
                   defaultValue={1}
@@ -242,6 +243,7 @@ export function BookingForm({
               <Field
                 label="City or ZIP"
                 name="cityZip"
+                autoComplete="postal-code"
                 maxLength={100}
                 required
                 hint="No street address needed yet."
